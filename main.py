@@ -1,8 +1,9 @@
 """Writes one honest "restart required" popup to entry.txt.
 
-The setup is the button everybody presses. The popup takes "Remind Me Later" at
-its word and picks the one moment nobody could forget, so the worst detail of
-the interruption is also the last thing read.
+The popup admits three things in order: it timed itself for the moment work
+began, its promise to restore the tabs has never once been kept, and the choice
+it offers is between restarting now and restarting slightly later. The fake
+choice comes last, so the line ends on the two buttons everybody has seen.
 """
 
 import os
@@ -11,9 +12,9 @@ from pathlib import Path
 MAX_CHARS = 199
 
 POPUP = (
-    "Restart required to install updates. You clicked Remind Me Later 23 times, "
-    "so we waited for a time you'd remember: "
-    "11:58 p.m., thesis due at midnight, 40 unsaved tabs."
+    "Restart required. We waited until you finally started working. "
+    "Your 40 unsaved tabs will be restored afterward (we have never once done this). "
+    "[Restart now] [Restart in 5 minutes]"
 )
 
 
