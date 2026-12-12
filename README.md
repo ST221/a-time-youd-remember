@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/ST221/a-time-youd-remember/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 [![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/ST221/a-time-youd-remember/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
-One honest update popup, shown the moment real work begins:
+One honest update popup, shown at the worst possible moment:
 
-> Restart required. We waited until you finally started working. Your 40 unsaved tabs will be restored afterward (we have never once done this). [Restart now] [Restart in 5 minutes]
+> Restart required to install the update that finally makes Remind Me Later work. Restarting now, mid-presentation, since you've clicked it 23 times. [OK]
 
-It confesses its timing, confesses its broken promise, and then offers the only choice it ever offers: restart now, or restart a little later.
+The update it forces on you is the one that fixes postponing updates, so it cannot be postponed. It picks the middle of your presentation, and it offers the only choice these popups ever offer: OK.
 
 ## Run
 

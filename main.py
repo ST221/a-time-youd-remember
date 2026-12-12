@@ -1,9 +1,9 @@
 """Writes one honest "restart required" popup to entry.txt.
 
-The popup admits three things in order: it timed itself for the moment work
-began, its promise to restore the tabs has never once been kept, and the choice
-it offers is between restarting now and restarting slightly later. The fake
-choice comes last, so the line ends on the two buttons everybody has seen.
+The popup is an irony in two beats: the update it insists on is the one that
+fixes Remind Me Later, and so it refuses to be postponed. The second beat adds
+the worst moment (mid-presentation) and ends on a single [OK], the choice
+these popups really offer.
 """
 
 import os
@@ -12,9 +12,8 @@ from pathlib import Path
 MAX_CHARS = 199
 
 POPUP = (
-    "Restart required. We waited until you finally started working. "
-    "Your 40 unsaved tabs will be restored afterward (we have never once done this). "
-    "[Restart now] [Restart in 5 minutes]"
+    "Restart required to install the update that finally makes Remind Me Later work. "
+    "Restarting now, mid-presentation, since you've clicked it 23 times. [OK]"
 )
 
 
